@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası · Privacy Policy — Video to Audio & Video Cutter</title>
+<meta name="description" content="Privacy Policy for the Video to Audio & Video Cutter (MP3 Dönüştürücü Video) Android app by Nova Orion. Gizlilik Politikası.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f6fb; --surface:#ffffff; --surface-2:#f0f2fa; --text:#141831; --muted:#5b6080;
+  --line:#e3e6f2; --brand:#3d3dd6; --brand-2:#7a4dff; --accent:#00b3a4; --navy:#00004d;
+  --warn-bg:#fff7e6; --warn-line:#f5b544; --shadow:0 1px 2px rgba(20,24,49,.04),0 8px 30px rgba(20,24,49,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0b0d1c; --surface:#13162b; --surface-2:#1a1e38; --text:#e9eaf6; --muted:#a2a6c4;
+    --line:#262a4a; --brand:#8b8bff; --brand-2:#b394ff; --accent:#3ad6c7;
+    --warn-bg:#2a2210; --warn-line:#c99528; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 30px rgba(0,0,0,.35);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--brand);text-decoration:none;font-weight:500}
+a:hover{text-decoration:underline}
+
+/* Language visibility: without JS both languages show */
+html[data-lang="tr"] [lang="en"]:not(html){display:none!important}
+html[data-lang="en"] [lang="tr"]:not(html){display:none!important}
+
+.hero{position:relative;overflow:hidden;color:#fff;background:
+  radial-gradient(900px 400px at 85% -10%,rgba(122,77,255,.55),transparent 60%),
+  radial-gradient(700px 380px at 0% 120%,rgba(0,179,164,.35),transparent 60%),
+  linear-gradient(135deg,#00004d 0%,#1d1a8a 55%,#3d2bb8 100%);
+  padding:28px 16px 88px}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(to bottom,#000,transparent);pointer-events:none}
+.bar{max-width:860px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+.logo{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#7a4dff,#00b3a4);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.switch{display:inline-flex;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:3px;backdrop-filter:blur(6px)}
+.switch button{all:unset;cursor:pointer;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:600;color:rgba(255,255,255,.8)}
+.switch button[aria-pressed="true"]{background:#fff;color:var(--navy)}
+.switch button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hero-inner{max-width:860px;margin:44px auto 0;position:relative;z-index:1}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#c9c4ff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:4px 10px;border-radius:999px}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.15;margin:14px 0 10px;font-weight:800;letter-spacing:-.02em}
+.sub{color:#d9d8ff;margin:0;font-size:17px;max-width:640px}
+.meta{margin-top:16px;font-size:14px;color:#b9b6ee}
+
+main{max-width:860px;margin:-56px auto 0;padding:0 16px 48px;position:relative;z-index:2}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow)}
+.card .ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:var(--surface-2);margin-bottom:10px}
+.card .ic svg{width:20px;height:20px;stroke:var(--brand);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card b{display:block;font-size:15px;margin-bottom:2px}
+.card span{font-size:14px;color:var(--muted);line-height:1.5;display:block}
+
+.doc{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:clamp(20px,4vw,44px)}
+.toc{background:var(--surface-2);border-radius:14px;padding:16px 20px;margin-bottom:28px}
+.toc strong{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.toc ol{margin:8px 0 0;padding-left:20px;columns:2;column-gap:28px;font-size:15px}
+.toc li{break-inside:avoid;margin:2px 0}
+@media (max-width:600px){.toc ol{columns:1}}
+h2{font-size:22px;line-height:1.3;margin:36px 0 10px;letter-spacing:-.01em;scroll-margin-top:16px;display:flex;gap:10px;align-items:baseline}
+h2 .n{font-size:14px;font-weight:700;color:var(--brand);background:var(--surface-2);border-radius:8px;padding:2px 8px;flex:none}
+section:first-of-type h2{margin-top:0}
+h3{font-size:17px;margin:20px 0 6px}
+p{margin:0 0 12px}
+ul{margin:0 0 14px;padding-left:22px}
+li{margin:4px 0}
+.note{background:var(--surface-2);border-left:4px solid var(--brand);border-radius:10px;padding:14px 16px;margin:14px 0}
+.warn{background:var(--warn-bg);border-left-color:var(--warn-line)}
+.tablewrap{overflow-x:auto;margin:10px 0 16px;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:520px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--surface-2);font-weight:600;font-size:14px}
+tr:last-child td{border-bottom:none}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--surface-2);padding:2px 6px;border-radius:6px;word-break:break-word}
+.partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:10px 0 16px}
+.partner{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--surface)}
+.partner b{display:block}
+.partner small{color:var(--muted);display:block;margin-bottom:4px}
+.contact{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:linear-gradient(135deg,var(--surface-2),var(--surface));border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-top:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;padding:10px 18px;border-radius:999px;font-weight:600}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+footer{text-align:center;color:var(--muted);font-size:14px;margin-top:28px}
+.top{position:fixed;right:16px;bottom:16px;width:42px;height:42px;border-radius:50%;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .2s}
+.top.show{opacity:1;pointer-events:auto}
+.top svg{width:18px;height:18px;stroke:var(--text);fill:none;stroke-width:2.2}
+@media print{.hero{background:#00004d!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.switch,.top{display:none}main{margin-top:16px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="bar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </div>
+      Nova Orion
+    </div>
+    <div class="switch" role="group" aria-label="Language / Dil">
+      <button type="button" data-set="tr" aria-pressed="true">TR</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+  <div class="hero-inner">
+    <span class="eyebrow" lang="tr">Gizlilik Politikası</span>
+    <span class="eyebrow" lang="en">Privacy Policy</span>
+    <h1>Video to Audio &amp; Video Cutter</h1>
+    <p class="sub" lang="tr">MP3 Dönüştürücü Video uygulaması hangi verileri işler, neden işler ve bu konuda hangi seçeneklere sahipsiniz.</p>
+    <p class="sub" lang="en">What data the app handles, why, and the choices you have.</p>
+    <div class="meta">
+      <span lang="tr">Yürürlük tarihi: 19 Kasım 2026 · Android uygulama kimliği: <code style="background:rgba(255,255,255,.12);color:#fff">com.novaorion.mp3converter</code></span>
+      <span lang="en">Effective date: November 19, 2026 · Android app ID: <code style="background:rgba(255,255,255,.12);color:#fff">com.novaorion.mp3converter</code></span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= ÖZET / AT A GLANCE ================= -->
+  <div class="summary">
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+      <b lang="tr">Dosyalar cihazda kalır</b><b lang="en">Files stay on your device</b>
+      <span lang="tr">Videolarınız ve fotoğraflarınız telefonunuzda işlenir, hiçbir sunucuya yüklenmez.</span>
+      <span lang="en">Videos and photos are processed on your phone and never uploaded to any server.</span>
+    </div>
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg></div>
+      <b lang="tr">Hesap yok</b><b lang="en">No account</b>
+      <span lang="tr">Kayıt, giriş, ad, e-posta veya telefon numarası istenmez.</span>
+      <span lang="en">No sign-up, login, name, email or phone number is asked for.</span>
+    </div>
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 21h10M9 9h6M9 13h4"/></svg></div>
+      <b lang="tr">Reklam iş ortakları</b><b lang="en">Ad partners</b>
+      <span lang="tr">Ücretsiz sürüm reklam gösterir; reklam SDK'ları cihaz verisi toplayabilir (Bölüm 5).</span>
+      <span lang="en">The free app shows ads; ad SDKs may collect device data (Section 5).</span>
+    </div>
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div>
+      <b lang="tr">Ödemeler Google Play'de</b><b lang="en">Payments via Google Play</b>
+      <span lang="tr">Kart bilgilerinizi hiçbir zaman görmeyiz veya saklamayız.</span>
+      <span lang="en">We never see or store your card details.</span>
+    </div>
+  </div>
+
+  <article class="doc">
+
+    <!-- ========================= TÜRKÇE ========================= -->
+    <div lang="tr">
+      <nav class="toc" aria-label="İçindekiler">
+        <strong>İçindekiler</strong>
+        <ol>
+          <li><a href="#tr-1">Kapsam ve geliştirici</a></li>
+          <li><a href="#tr-2">Medya dosyalarınız</a></li>
+          <li><a href="#tr-3">Cihazda saklanan veriler</a></li>
+          <li><a href="#tr-4">Toplamadığımız veriler</a></li>
+          <li><a href="#tr-5">Reklamlar</a></li>
+          <li><a href="#tr-6">Uygulama içi satın alımlar</a></li>
+          <li><a href="#tr-7">İzinler</a></li>
+          <li><a href="#tr-8">Paylaşım ve güvenlik</a></li>
+          <li><a href="#tr-9">Saklama ve silme</a></li>
+          <li><a href="#tr-10">Çocukların gizliliği</a></li>
+          <li><a href="#tr-11">Haklarınız</a></li>
+          <li><a href="#tr-12">Değişiklikler ve iletişim</a></li>
+        </ol>
+      </nav>
+
+      <section id="tr-1">
+        <h2><span class="n">1</span>Kapsam ve geliştirici</h2>
+        <p>Bu Gizlilik Politikası, <strong>Nova Orion</strong> ("biz") tarafından geliştirilen ve Google Play'de <strong>Video to Audio &amp; Video Cutter</strong> / <strong>Videodan Sese Dönüştür &amp; Kes</strong> (MP3 Dönüştürücü Video) adıyla yayımlanan Android uygulaması ("Uygulama") için geçerlidir.</p>
+        <p>Uygulama; videodan ses çıkarma, video kesme, videonun sesini kaldırma, müzik ve video oynatma, zil sesi ayarlama ve fotoğraf düzenleme özellikleri sunar. Uygulamanın kendine ait bir sunucusu yoktur ve biz sizin hakkınızda hiçbir kişisel veri almayız.</p>
+      </section>
+
+      <section id="tr-2">
+        <h2><span class="n">2</span>Medya dosyalarınız</h2>
+        <ul>
+          <li><strong>Seçim:</strong> Videolar ve fotoğraflar Android'in sistem <em>Fotoğraf Seçicisi</em> ile seçilir. Uygulama yalnızca sizin seçtiğiniz dosyalara erişir; galerinizin tamamına erişim izni istemez. Başka bir uygulamadaki "Paylaş" menüsünden gönderdiğiniz videolar da aynı şekilde yalnızca o dosya için açılır.</li>
+          <li><strong>İşleme:</strong> Dönüştürme, kesme, ses kaldırma ve fotoğraf düzenleme işlemlerinin tamamı cihazınızda (FFmpeg ve Android medya kütüphaneleriyle) yapılır. Dosyalarınız, içerikleri veya dosya adları bize ya da herhangi bir üçüncü tarafa <strong>gönderilmez</strong>.</li>
+          <li><strong>Kaydetme:</strong> Oluşturulan ses dosyaları cihazınızın <code>Music</code>, videolar ise <code>Movies</code> klasörü altına (<code>VideoEditor</code>) kaydedilir. Bu dosyalar siz silene kadar cihazınızda kalır.</li>
+          <li><strong>Paylaşma:</strong> Bir dosyayı yalnızca siz "Paylaş" dediğinizde, Android paylaşım menüsünde sizin seçtiğiniz uygulamaya iletilir.</li>
+        </ul>
+      </section>
+
+      <section id="tr-3">
+        <h2><span class="n">3</span>Cihazda saklanan veriler</h2>
+        <p>Uygulamanın çalışması için aşağıdaki küçük ayar verileri yalnızca cihazınızdaki uygulama depolamasında tutulur ve bize gönderilmez:</p>
+        <ul>
+          <li>Tema, dil, ses formatı/kalitesi gibi tercihleriniz</li>
+          <li>Kredi bakiyeniz ve günlük ücretsiz kredinin en son ne zaman verildiği</li>
+          <li>Oynatıcı ayarları (ör. karışık çalma, döngü, hız)</li>
+        </ul>
+        <p>Bu veriler uygulamanın verilerini temizlediğinizde veya uygulamayı kaldırdığınızda silinir.</p>
+      </section>
+
+      <section id="tr-4">
+        <h2><span class="n">4</span>Toplamadığımız veriler</h2>
+        <p>Biz (Nova Orion) aşağıdakileri <strong>toplamayız</strong>: ad, e-posta, telefon numarası, rehber, mesajlar, kesin konum, mikrofon veya kamera kaydı, medya dosyalarınızın içeriği. Uygulamada kullanıcı hesabı, kendi analitik aracımız veya kendi çökme raporlama servisimiz bulunmaz.</p>
+        <div class="note warn">Ancak uygulamada yer alan üçüncü taraf reklam ve ödeme hizmetleri, kendi politikaları doğrultusunda bazı cihaz verilerini toplayabilir. Ayrıntılar Bölüm 5 ve 6'dadır.</div>
+      </section>
+
+      <section id="tr-5">
+        <h2><span class="n">5</span>Reklamlar</h2>
+        <p>Uygulama ücretsizdir ve banner, geçiş (tam ekran) ve ödüllü reklamlar gösterir. Ödüllü reklamı izlemeyi siz seçtiğinizde karşılığında uygulama içi kredi kazanırsınız. Reklamlar aşağıdaki iş ortakları tarafından sunulur:</p>
+        <div class="partners">
+          <div class="partner"><small>Reklam aracılığı (mediation)</small><b>Unity LevelPlay (ironSource)</b><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Gizlilik politikası</a></div>
+          <div class="partner"><small>Reklam ağı</small><b>Unity Ads</b><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Gizlilik politikası</a></div>
+          <div class="partner"><small>Reklam ağı</small><b>Google AdMob</b><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google reklam politikası</a></div>
+        </div>
+        <p>Bu hizmetler, reklam göstermek, reklam performansını ölçmek, sahtekârlığı önlemek ve (izin verdiğiniz ölçüde) reklamları kişiselleştirmek için şu verileri <strong>otomatik olarak</strong> toplayabilir:</p>
+        <ul>
+          <li>Reklam kimliği (Android Advertising ID)</li>
+          <li>IP adresi ve buna dayalı yaklaşık konum (ülke/şehir düzeyi)</li>
+          <li>Cihaz modeli, işletim sistemi sürümü, dil, ekran ve ağ türü gibi cihaz bilgileri</li>
+          <li>Reklam etkileşimleri (gösterim, tıklama, izlenme) ve reklam SDK'sına ait tanılama/çökme verileri</li>
+        </ul>
+        <p>Bu veriler doğrudan ilgili iş ortağına gider; bize iletilmez. Uygulama ayrıca, geliştiricinin kendi test cihazında gerçek reklam gösterilmesini önlemek için reklam kimliğini yalnızca cihaz üzerinde bir listeyle karşılaştırır; bu değer kaydedilmez ve hiçbir yere gönderilmez.</p>
+        <h3>Reklam tercihlerinizi yönetme</h3>
+        <p>Android <em>Ayarlar → Google → Reklamlar</em> (veya <em>Ayarlar → Gizlilik → Reklamlar</em>) bölümünden reklam kimliğinizi sıfırlayabilir veya silebilirsiniz. Reklam kimliğini sildiğinizde reklamlar gösterilmeye devam eder, ancak kişiselleştirilmez.</p>
+      </section>
+
+      <section id="tr-6">
+        <h2><span class="n">6</span>Uygulama içi satın alımlar</h2>
+        <p>Uygulamada isteğe bağlı kredi paketleri satın alabilirsiniz. Tüm ödemeler <strong>Google Play Faturalandırma</strong> sistemi tarafından işlenir. Kart bilgileriniz, adınız veya fatura adresiniz bize iletilmez. Uygulama, kredileri hesabınıza eklemek için yalnızca Google Play'den gelen satın alma onayını (ürün kimliği ve satın alma durumu) cihaz üzerinde kullanır. Google'ın verileri nasıl işlediği için <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a>'na bakın.</p>
+      </section>
+
+      <section id="tr-7">
+        <h2><span class="n">7</span>İzinler</h2>
+        <div class="tablewrap"><table>
+          <thead><tr><th>İzin</th><th>Neden kullanılır</th></tr></thead>
+          <tbody>
+            <tr><td>Bildirimler</td><td>Arka planda süren dönüştürmenin ilerlemesini ve müzik çalarken oynatma kontrollerini göstermek için. İsterseniz reddedebilirsiniz.</td></tr>
+            <tr><td>Ön plan hizmeti</td><td>Uzun dönüştürmelerin ve müzik çalmanın uygulama arka plandayken de sürmesi için.</td></tr>
+            <tr><td>Depolama (yalnızca Android 12 ve altı)</td><td>Seçtiğiniz dosyaları okumak ve oluşturulan dosyaları kaydetmek için. Android 13+ sürümlerinde bu izin istenmez.</td></tr>
+            <tr><td>Sistem ayarlarını değiştirme</td><td>Yalnızca bir sesi "zil sesi yap" seçeneğiyle zil sesi olarak ayarlamak istediğinizde ve sizin onayınızla.</td></tr>
+            <tr><td>Medya konumuna erişim</td><td>Uygulama bu izinle konum bilgisi toplamaz; medya dosyalarındaki konum verisi okunmaz, saklanmaz ve gönderilmez.</td></tr>
+            <tr><td>İnternet</td><td>Yalnızca reklamları yüklemek ve Google Play satın alımlarını yapmak için. Dönüştürme ve düzenleme internetsiz çalışır.</td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <section id="tr-8">
+        <h2><span class="n">8</span>Paylaşım ve güvenlik</h2>
+        <p>Kişisel verilerinizi satmayız, kiralamayız ve hiçbir üçüncü tarafla paylaşmayız. Veri işleyen tek üçüncü taraflar, Bölüm 5 ve 6'da adı geçen reklam ve ödeme hizmetleridir. Bu hizmetler verileri şifreli bağlantı (HTTPS/TLS) üzerinden iletir. Medya dosyalarınız cihazınızdan çıkmadığı için Android'in uygulama korumalı alanı (sandbox) ile korunur.</p>
+      </section>
+
+      <section id="tr-9">
+        <h2><span class="n">9</span>Saklama ve silme</h2>
+        <ul>
+          <li><strong>Cihazdaki ayarlar ve krediler:</strong> <em>Ayarlar → Uygulamalar → Video to Audio → Depolama → Verileri temizle</em> ile veya uygulamayı kaldırarak silebilirsiniz.</li>
+          <li><strong>Oluşturduğunuz dosyalar:</strong> <code>Music</code> ve <code>Movies</code> klasörlerinde kalır; dosya yöneticisinden veya uygulamanın içinden silebilirsiniz.</li>
+          <li><strong>Reklam verileri:</strong> İlgili iş ortağının politikasına göre saklanır. Reklam kimliğinizi sıfırlayarak veya silerek bağlantıyı koparabilirsiniz.</li>
+        </ul>
+        <p>Biz hiçbir kişisel veri tutmadığımız için sunucu tarafında silinecek bir hesap veya kayıt yoktur.</p>
+      </section>
+
+      <section id="tr-10">
+        <h2><span class="n">10</span>Çocukların gizliliği</h2>
+        <p>Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamayız. Bir çocuğun verilerinin reklam iş ortaklarımız tarafından toplandığını düşünüyorsanız bizimle iletişime geçin; gerekli adımları atmanıza yardımcı oluruz.</p>
+      </section>
+
+      <section id="tr-11">
+        <h2><span class="n">11</span>Haklarınız</h2>
+        <p>Bulunduğunuz yere göre 6698 sayılı KVKK, AB Genel Veri Koruma Tüzüğü (GDPR) veya Kaliforniya (CCPA/CPRA) gibi yasalar size verilerinize erişme, düzeltme, silme, işlemeye itiraz etme ve kişiselleştirilmiş reklamdan çıkma hakları tanır. Bizde sizinle ilişkilendirilebilen bir veri bulunmaz; reklam verileriyle ilgili talepleri doğrudan ilgili iş ortağına iletebilir veya bize yazabilirsiniz, size yol gösteririz.</p>
+      </section>
+
+      <section id="tr-12">
+        <h2><span class="n">12</span>Değişiklikler ve iletişim</h2>
+        <p>Bu politikayı uygulamadaki değişikliklere göre güncelleyebiliriz. Güncel sürüm her zaman bu sayfada yayımlanır ve en üstteki tarih değiştirilir.</p>
+        <div class="contact">
+          <div><strong>Nova Orion</strong><br><span style="color:var(--muted)">Sorularınız ve talepleriniz için</span></div>
+          <a class="btn" href="mailto:nova.orion.dev@gmail.com">nova.orion.dev@gmail.com</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- ========================= ENGLISH ========================= -->
+    <div lang="en">
+      <nav class="toc" aria-label="Contents">
+        <strong>Contents</strong>
+        <ol>
+          <li><a href="#en-1">Scope and developer</a></li>
+          <li><a href="#en-2">Your media files</a></li>
+          <li><a href="#en-3">Data stored on your device</a></li>
+          <li><a href="#en-4">Data we do not collect</a></li>
+          <li><a href="#en-5">Advertising</a></li>
+          <li><a href="#en-6">In-app purchases</a></li>
+          <li><a href="#en-7">Permissions</a></li>
+          <li><a href="#en-8">Sharing and security</a></li>
+          <li><a href="#en-9">Retention and deletion</a></li>
+          <li><a href="#en-10">Children's privacy</a></li>
+          <li><a href="#en-11">Your rights</a></li>
+          <li><a href="#en-12">Changes and contact</a></li>
+        </ol>
+      </nav>
+
+      <section id="en-1">
+        <h2><span class="n">1</span>Scope and developer</h2>
+        <p>This Privacy Policy applies to the Android app published on Google Play as <strong>Video to Audio &amp; Video Cutter</strong> (also known as MP3 Dönüştürücü Video) (the "App"), developed by <strong>Nova Orion</strong> ("we", "us").</p>
+        <p>The App lets you extract audio from video, trim videos, remove sound from videos, play music and video, set ringtones and edit photos. The App has no server of its own, and we do not receive any personal data about you.</p>
+      </section>
+
+      <section id="en-2">
+        <h2><span class="n">2</span>Your media files</h2>
+        <ul>
+          <li><strong>Selection:</strong> Videos and photos are chosen with Android's system <em>Photo Picker</em>. The App only gets access to the files you pick; it does not request access to your whole gallery. Videos you send from another app's "Share" menu are opened the same way, for that file only.</li>
+          <li><strong>Processing:</strong> Converting, trimming, removing audio and photo editing all happen on your device (using FFmpeg and Android media libraries). Your files, their contents and their names are <strong>never sent</strong> to us or to any third party.</li>
+          <li><strong>Saving:</strong> Audio you create is saved under your device's <code>Music</code> folder and videos under <code>Movies</code> (<code>VideoEditor</code>). These files stay on your device until you delete them.</li>
+          <li><strong>Sharing:</strong> A file is sent to another app only when you tap "Share" and choose that app in Android's share menu.</li>
+        </ul>
+      </section>
+
+      <section id="en-3">
+        <h2><span class="n">3</span>Data stored on your device</h2>
+        <p>To work, the App keeps a few small settings in its private storage on your device. They are not sent to us:</p>
+        <ul>
+          <li>Your preferences, such as theme, language and audio format/quality</li>
+          <li>Your credit balance and when the last free daily credit was given</li>
+          <li>Player settings (e.g. shuffle, loop, speed)</li>
+        </ul>
+        <p>This data is deleted when you clear the App's data or uninstall the App.</p>
+      </section>
+
+      <section id="en-4">
+        <h2><span class="n">4</span>Data we do not collect</h2>
+        <p>We (Nova Orion) do <strong>not</strong> collect your name, email, phone number, contacts, messages, precise location, microphone or camera recordings, or the contents of your media files. The App has no user accounts, no analytics tool of our own and no crash-reporting service of our own.</p>
+        <div class="note warn">However, the third-party advertising and payment services built into the App may collect some device data under their own policies. See Sections 5 and 6.</div>
+      </section>
+
+      <section id="en-5">
+        <h2><span class="n">5</span>Advertising</h2>
+        <p>The App is free and shows banner, interstitial (full-screen) and rewarded ads. When you choose to watch a rewarded ad, you earn in-app credits. Ads are provided by these partners:</p>
+        <div class="partners">
+          <div class="partner"><small>Ad mediation</small><b>Unity LevelPlay (ironSource)</b><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Privacy policy</a></div>
+          <div class="partner"><small>Ad network</small><b>Unity Ads</b><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Privacy policy</a></div>
+          <div class="partner"><small>Ad network</small><b>Google AdMob</b><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google uses ad data</a></div>
+        </div>
+        <p>To serve ads, measure their performance, prevent fraud and (where you allow it) personalize ads, these services may <strong>automatically</strong> collect:</p>
+        <ul>
+          <li>Advertising ID (Android Advertising ID)</li>
+          <li>IP address and approximate location derived from it (country/city level)</li>
+          <li>Device information such as model, OS version, language, screen and network type</li>
+          <li>Ad interactions (impressions, clicks, views) and diagnostic/crash data of the ad SDK</li>
+        </ul>
+        <p>This data goes directly to the relevant partner and is not passed to us. The App also compares the advertising ID, on the device only, with a list of the developer's own test devices so that real ads are not served to them; this value is not stored or sent anywhere.</p>
+        <h3>Managing your ad choices</h3>
+        <p>In Android <em>Settings → Google → Ads</em> (or <em>Settings → Privacy → Ads</em>) you can reset or delete your advertising ID. After deleting it, you will still see ads, but they will not be personalized.</p>
+      </section>
+
+      <section id="en-6">
+        <h2><span class="n">6</span>In-app purchases</h2>
+        <p>You can optionally buy credit packs in the App. All payments are handled by <strong>Google Play Billing</strong>. Your card details, name and billing address are not shared with us. To add credits, the App only uses the purchase confirmation from Google Play (product ID and purchase status) on your device. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> for how Google handles your data.</p>
+      </section>
+
+      <section id="en-7">
+        <h2><span class="n">7</span>Permissions</h2>
+        <div class="tablewrap"><table>
+          <thead><tr><th>Permission</th><th>Why it is used</th></tr></thead>
+          <tbody>
+            <tr><td>Notifications</td><td>To show the progress of conversions running in the background and playback controls while music plays. You can decline it.</td></tr>
+            <tr><td>Foreground service</td><td>So long conversions and music playback keep running while the App is in the background.</td></tr>
+            <tr><td>Storage (Android 12 and lower only)</td><td>To read the files you pick and save the files you create. It is not requested on Android 13+.</td></tr>
+            <tr><td>Modify system settings</td><td>Only when you choose "Set as ringtone", and only with your approval.</td></tr>
+            <tr><td>Access media location</td><td>The App does not collect location with this permission; location metadata in media files is not read, stored or sent.</td></tr>
+            <tr><td>Internet</td><td>Only to load ads and complete Google Play purchases. Converting and editing work offline.</td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <section id="en-8">
+        <h2><span class="n">8</span>Sharing and security</h2>
+        <p>We do not sell, rent or share your personal data with anyone. The only third parties that process data are the advertising and payment services named in Sections 5 and 6, which transmit data over encrypted connections (HTTPS/TLS). Because your media files never leave your device, they are protected by Android's app sandbox.</p>
+      </section>
+
+      <section id="en-9">
+        <h2><span class="n">9</span>Retention and deletion</h2>
+        <ul>
+          <li><strong>Settings and credits on your device:</strong> delete them with <em>Settings → Apps → Video to Audio → Storage → Clear data</em>, or by uninstalling the App.</li>
+          <li><strong>Files you create:</strong> they stay in your <code>Music</code> and <code>Movies</code> folders; delete them from a file manager or inside the App.</li>
+          <li><strong>Advertising data:</strong> kept according to each partner's policy. You can break the link by resetting or deleting your advertising ID.</li>
+        </ul>
+        <p>Since we hold no personal data, there is no account or server-side record to delete.</p>
+      </section>
+
+      <section id="en-10">
+        <h2><span class="n">10</span>Children's privacy</h2>
+        <p>The App is not directed at children under 13, and we do not knowingly collect personal data from children. If you believe a child's data has been collected by our ad partners, contact us and we will help you take the right steps.</p>
+      </section>
+
+      <section id="en-11">
+        <h2><span class="n">11</span>Your rights</h2>
+        <p>Depending on where you live, laws such as the EU General Data Protection Regulation (GDPR), Türkiye's KVKK (Law No. 6698) or the California CCPA/CPRA give you rights to access, correct and delete your data, to object to processing and to opt out of personalized advertising. We hold no data that can be linked to you; you can send requests about advertising data directly to the relevant partner, or write to us and we will point you in the right direction.</p>
+      </section>
+
+      <section id="en-12">
+        <h2><span class="n">12</span>Changes and contact</h2>
+        <p>We may update this policy when the App changes. The current version is always published on this page, and the date at the top is updated.</p>
+        <div class="contact">
+          <div><strong>Nova Orion</strong><br><span style="color:var(--muted)">For questions and requests</span></div>
+          <a class="btn" href="mailto:nova.orion.dev@gmail.com">nova.orion.dev@gmail.com</a>
+        </div>
+      </section>
+    </div>
+
+  </article>
+
+  <footer>© 2026 Nova Orion · Video to Audio &amp; Video Cutter</footer>
+</main>
+
+<a class="top" href="#" aria-label="Top"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></a>
+
+<script>
+(function(){
+  var root=document.documentElement, buttons=document.querySelectorAll('[data-set]');
+  function pick(){
+    var q=new URLSearchParams(location.search).get('lang');
+    if(q==='tr'||q==='en') return q;
+    if(/^#en/.test(location.hash)) return 'en';
+    if(/^#tr/.test(location.hash)) return 'tr';
+    try{var s=localStorage.getItem('pp-lang'); if(s==='tr'||s==='en') return s;}catch(e){}
+    return (navigator.language||'tr').toLowerCase().indexOf('tr')===0?'tr':'en';
+  }
+  function set(l,save){
+    root.setAttribute('data-lang',l); root.lang=l;
+    document.title = l==='tr' ? 'Gizlilik Politikası — Video to Audio & Video Cutter' : 'Privacy Policy — Video to Audio & Video Cutter';
+    buttons.forEach(function(b){b.setAttribute('aria-pressed', b.dataset.set===l?'true':'false');});
+    if(save){try{localStorage.setItem('pp-lang',l);}catch(e){}}
+  }
+  buttons.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set,true);});});
+  set(pick(),false);
+  var top=document.querySelector('.top');
+  addEventListener('scroll',function(){top.classList.toggle('show',scrollY>600);},{passive:true});
+})();
+</script>
+</body>
+</html>
